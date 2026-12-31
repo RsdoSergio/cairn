@@ -1,7 +1,6 @@
 # Conversational Agent/Chatbot for Career Guidance
 
 > **Systems Engineering Team Project** — Politehnica University of Bucharest, **FILS**  
-> **Group:** Franceschi
 
 ## Project charter
 An AI chatbot that helps university students explore career paths, specializations and jobs based on their skills and interests.
