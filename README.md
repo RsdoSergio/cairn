@@ -1,4 +1,5 @@
 # Cairn: Conversational Agent for Career Guidance
+<img width="2000" height="267" alt="Diseño sin título" src="https://github.com/user-attachments/assets/8bd445b0-8a3a-4fdd-af72-1323d3aed0b0" />
 
 > **Systems Engineering Team Project** — Politehnica University of Bucharest, **FILS**  
 
