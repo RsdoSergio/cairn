@@ -1,4 +1,4 @@
-# Conversational Agent/Chatbot for Career Guidance
+# Cairn: Conversational Agent for Career Guidance
 
 > **Systems Engineering Team Project** — Politehnica University of Bucharest, **FILS**  
 
@@ -8,7 +8,5 @@ It addresses the lack of personalized guidance caused by overloaded academic adv
 Goal: a working web prototype by week 14, focused on technical careers.
 
 ## Team
-- Cristina María Buisac Liarte
-- Galo Mauricio Quinchuela Barahona
-- Sergio Rosado Ramos
-- Javier Velasco Alcolea
+| Name | Role |
+|------|------|
