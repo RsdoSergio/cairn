@@ -1,2 +1,2 @@
 # Docs
-Project report, WBS, Gantt chart and risk plan.
+Project report, WBS, Gantt chart, risk plan and presentation.
