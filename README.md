@@ -11,4 +11,5 @@ Goal: a working web prototype by week 14, focused on technical careers.
 ## Team
 | Name | Role |
 |------|------|
-| Cristina María Buisac Liarte ProjectManager |
+| Cristina María Buisac Liarte | ProjectManager |
+| Sergio Rosado Ramos | Backend and NLP Developer |
