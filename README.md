@@ -11,3 +11,4 @@ Goal: a working web prototype by week 14, focused on technical careers.
 ## Team
 | Name | Role |
 |------|------|
+| Sergio Rosado Ramos | Backend and NLP Developer |
